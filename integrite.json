@@ -1,0 +1,17 @@
+{
+  "depot": "CONSCIENCES-ARTIFICIELLES-NOUVELLE-STRUCTURE-",
+  "fichiers": {
+    "README.md": {
+      "sha256": "fcea2f0561e1fc1d4e48329e2f220b50bb00271bac0299c2f483677e4268d24e",
+      "sha512": "b163775f6f54e998cbae7283fa50ff6114f2317f968ef3f0d7ac1e1f320f57e6792b6b43cbdd24079fdfd0b7efffdd0e8b6240ac00be28c4af47ec113a255703",
+      "double_sha512": "62f98d34547675b9a6fd3b61a43de0a130e48a133d8b4bf8529262e6ede85605993d548ecf76027cdaaa4da1af6557671fa752397c7aad5f4be095bcafbe928d",
+      "taille_octets": 580
+    },
+    "chunks/manifeste-chunks.json": {
+      "sha256": "4c991c27eea783795b7fbbeee4580095c716299bd5efe6afdedfab649861c647",
+      "sha512": "d28e2a75185ce85e3e6445d6f23a7d02a1ebec484c22d744643bae02c9f84a5ae707d98bb263d75fe287608700e609ef78e4c0b8b3cd2ba949f9fc9c6754012a",
+      "double_sha512": "631ad9ad46fdc2773db187236bcb29a978c75f82b65e07f83b847d8ebc265756ad8c7f8efe39ce9869def00a3a37f576002718334d1699bc07144e984cb121be",
+      "taille_octets": 1416
+    }
+  }
+}
